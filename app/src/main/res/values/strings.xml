@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Components</string>
+    <string name="name_group_hint">Введите ФИО и группу</string>
+    <string name="name_group_default">Огиенко Вадим ПИ-241</string>
+    <string name="app_icon_desc">Иконка приложения</string>
+    <string name="ok">ОК</string>
+</resources>

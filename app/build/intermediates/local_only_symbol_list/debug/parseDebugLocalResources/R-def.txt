@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+id btnOk
+id etNameGroup
+id imgIcon
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_icon_desc
+string app_name
+string name_group_default
+string name_group_hint
+string ok
